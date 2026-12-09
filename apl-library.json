@@ -1,20 +1,20 @@
 {
-  "name": "requests_pkcs12",
-  "package": "requests_pkcs12",
-  "version": "1.0.0",
-  "title": "مكتبة requests_pkcs12 — مكتبة requests_pkcs12 للغة APL للغة APL",
-  "description": "مكتبة requests_pkcs12 للغة APL. كلمات عربية للغة APL تلف حزمة requests_pkcs12.",
-  "entry": "requests_pkcs12_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "requests_pkcs12"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "requests_pkcs12"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-requests_pkcs12"
+ "name": "requests_pkcs12",
+ "package": "requests_pkcs12",
+ "version": "1.0.0",
+ "title": "مكتبة requests_pkcs12 للغة APL",
+ "description": "مكتبة requests_pkcs12 للغة APL. كلمات عربية للغة APL تلف حزمة requests_pkcs12.",
+ "entry": "requests_pkcs12_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "requests_pkcs12"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "requests_pkcs12"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-requests_pkcs12"
 }
